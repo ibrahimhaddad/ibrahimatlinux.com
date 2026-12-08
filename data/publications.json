@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "type": "article",
+      "title": "The Hidden Pricing Logic of Open Source Investment",
+      "date": "Dec 2026",
+      "year": 2026,
+      "month": 12,
+      "topic": [
+        "ospo",
+        "strategy"
+      ],
+      "url": "https://doi.org/10.1109/MC.2026.3735180",
+      "legacy": null,
+      "cover": null,
+      "note": null,
+      "external": true
+    },
+    {
       "type": "ebook",
       "title": "Optimizing Developer Experience for High Engineering Performance (Japanese)",
       "date": "Dec 2026",
