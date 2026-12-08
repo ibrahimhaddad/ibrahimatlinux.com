@@ -28,7 +28,8 @@
       "legacy": null,
       "cover": "/assets/img/covers/2026-12-devex-jp.png",
       "note": null,
-      "external": false
+      "external": false,
+      "venue": "LF Research"
     },
     {
       "type": "ebook",
@@ -41,7 +42,8 @@
       "legacy": null,
       "cover": "/assets/img/covers/2026-09-devex.png",
       "note": null,
-      "external": false
+      "external": false,
+      "venue": "LF Research"
     },
     {
       "type": "article",
@@ -70,7 +72,8 @@
       "legacy": null,
       "cover": "/assets/img/covers/2026-09-oss-dev.png",
       "note": null,
-      "external": false
+      "external": false,
+      "venue": "LF Research"
     },
     {
       "type": "article",
@@ -96,7 +99,8 @@
       "legacy": "/wp-content/uploads/2026/07/lfr_ospo_roi_062926a-jp.pdf",
       "cover": "/assets/img/covers/2026-07-ospo-value-jp.jpeg",
       "note": null,
-      "external": false
+      "external": false,
+      "venue": "LF Research"
     },
     {
       "type": "article",
@@ -122,7 +126,8 @@
       "legacy": "/wp-content/uploads/2026/06/03_OSPO-ROI_Report-PDF_2026.pdf",
       "cover": "/assets/img/covers/2026-06-ospo-value.png",
       "note": null,
-      "external": false
+      "external": false,
+      "venue": "LF Research"
     },
     {
       "type": "article",
@@ -473,7 +478,8 @@
       "legacy": "/wp-content/uploads/2024/08/SBOM_Report-082024.pdf",
       "cover": "/assets/img/covers/2024-08-SBOM-cover.png",
       "note": null,
-      "external": false
+      "external": false,
+      "venue": "LF Research"
     },
     {
       "type": "article",
@@ -500,7 +506,8 @@
       "legacy": "/wp-content/uploads/2024/01/OpenSourceLicenseComplianceReport_010224.pdf",
       "cover": "/assets/img/covers/2024-01-compliancereport-1.png",
       "note": null,
-      "external": false
+      "external": false,
+      "venue": "LF Research"
     },
     {
       "type": "article",
@@ -527,7 +534,8 @@
       "legacy": "/wp-content/uploads/2023/03/LF-AI-DATA_Managing-OS-Projects-on-Github-2023_031623.pdf",
       "cover": "/assets/img/covers/2023-03-GH.png",
       "note": null,
-      "external": false
+      "external": false,
+      "venue": "LF Research"
     },
     {
       "type": "ebook",
@@ -540,7 +548,8 @@
       "legacy": "/wp-content/uploads/2023/02/LF_Research_Improving_Enterprise_OS_Dev_020623.pdf",
       "cover": "/assets/img/covers/2023-02-Cover_LF_Research_Improving_Enterprise_OS_Dev.png",
       "note": null,
-      "external": false
+      "external": false,
+      "venue": "LF Research"
     },
     {
       "type": "ebook",
@@ -566,7 +575,8 @@
       "legacy": "/wp-content/uploads/2023/01/OSPO-CN.pdf",
       "cover": "/assets/img/covers/2023-01-ospo-mandarine.png",
       "note": null,
-      "external": false
+      "external": false,
+      "venue": "LF Research"
     },
     {
       "type": "ebook",
@@ -579,7 +589,8 @@
       "legacy": "/wp-content/uploads/2022/11/LFResearch_AI_Data_Releasing_Internal_Code_Report-1.pdf",
       "cover": "/assets/img/covers/2022-11-open-sourcing-cover-725x1024.png",
       "note": null,
-      "external": false
+      "external": false,
+      "venue": "LF Research"
     },
     {
       "type": "book",
@@ -605,7 +616,8 @@
       "legacy": "/wp-content/uploads/2022/08/LFR_LFAID_Deep_Dive_Open_Source_Program_Offices_081922.pdf",
       "cover": "/assets/img/covers/2022-08-ospo-cover-742x1024.png",
       "note": null,
-      "external": false
+      "external": false,
+      "venue": "LF Research"
     },
     {
       "type": "ebook",
@@ -618,7 +630,8 @@
       "legacy": "/wp-content/uploads/2022/07/LFR_LFAID_Guide_to_Enterprise_Open_Source_CN_Translation_A4.pdf",
       "cover": "/assets/img/covers/2022-07-Enterprise-CN-ed-723x1024.png",
       "note": null,
-      "external": false
+      "external": false,
+      "venue": "LF Research"
     },
     {
       "type": "article",
@@ -644,7 +657,8 @@
       "legacy": "/wp-content/uploads/2022/05/LFR_LFAID_Guide_to_Enterprise_Open_Source_052522.A4.pdf",
       "cover": "/assets/img/covers/2022-05-OSS-Enterprise-723x1024.png",
       "note": null,
-      "external": false
+      "external": false,
+      "venue": "LF Research"
     },
     {
       "type": "ebook",
@@ -657,7 +671,8 @@
       "legacy": "/wp-content/uploads/2022/03/AI_Data_OS_Report_A4_032329.pdf",
       "cover": "/assets/img/covers/2022-03-AI-Paper-Cover-1.png",
       "note": null,
-      "external": false
+      "external": false,
+      "venue": "LF Research"
     },
     {
       "type": "article",

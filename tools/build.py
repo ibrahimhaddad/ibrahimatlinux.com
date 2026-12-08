@@ -128,13 +128,17 @@ def card(i):
     note = ''
     if i.get('note'):
         note = (f'\n            <p class="pub__note">{esc(i["note"])}</p>')
+    # Same idea as the rows: name the publisher only where there is one worth
+    # naming, so the line marks a report out instead of decorating every card.
+    venue = (f'\n            <p class="pub__venue">{esc(i["venue"])}</p>'
+             if i.get('venue') else '')
     return f'''        <a class="pub" data-type="{i['type']}" data-topic="{' '.join(topics(i))}" data-year="{i['year']}"
            href="{html.escape(i['url'], quote=True)}"{ext_attrs(i)}>
           <div class="pub__cover">
             <img loading="lazy" src="{i['cover']}" alt="Cover of {esc(i['title'])}">
           </div>
           <div class="pub__body">
-            <p class="pub__title">{esc(i['title'])}</p>{note}
+            <p class="pub__title">{esc(i['title'])}</p>{note}{venue}
             <div class="pub__meta">
               <span class="badge">{TYPE_LABEL[i['type']]}</span><span>{i['date']}</span>
             </div>

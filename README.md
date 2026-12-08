@@ -71,8 +71,16 @@ distinction, so an entry can carry an optional `venue`:
 
     "venue": "Peer-reviewed &middot; Computer, IEEE Computer Society, vol. 59 no. 12"
 
-It shows as a small muted line under the title, and it is searchable, so the
-search box finds "IEEE" even though the word is not in the title.
+It shows as a small muted line under the title, on a cover card as well as on
+a row, and it is searchable, so the search box finds "IEEE" or "LF Research"
+even though neither appears in a title.
+
+The fifteen reports marked `LF Research` were decided by looking at the
+rendered covers, not by searching the text. The logo is vector art and never
+appears in a PDF's text layer, so grep finds nothing and a report published by
+FOSSID or the TODO Group looks the same as one published by LF Research. The
+distinction on the cover is the word "Research" beside the Linux Foundation
+mark; everything from March 2022 has it, and nothing before does.
 
 **Leave it out for anything not formally published.** The line works because
 most rows do not have one. Putting "LinkedIn" on twenty-eight entries would

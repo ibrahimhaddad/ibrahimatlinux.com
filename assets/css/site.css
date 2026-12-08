@@ -374,10 +374,12 @@ hr{ border:0; border-top:1px solid var(--line); margin:2.5rem 0 }
 .row__date{ flex:0 0 105px; font-size:var(--fs-micro); color:var(--muted); text-transform:uppercase; letter-spacing:.05em; font-weight:600 }
 .row__title{ flex:1; font-weight:500; color:var(--ink); font-size:1rem; line-height:1.45 }
 .row__title a{ color:var(--ink) }
-/* Where a piece was formally published. Deliberately quiet: it earns attention
-   by being the only line most rows do not have. */
-.row__venue{
-  display:block; margin-top:.25rem;
+/* Where a piece was formally published, on a row and on a cover card alike.
+   Deliberately quiet: it earns attention by being the line most entries do
+   not have. */
+.row__venue,
+.pub__venue{
+  display:block; margin:.25rem 0 0;
   font-size:var(--fs-micro); color:var(--muted);
   letter-spacing:.01em;
 }
