@@ -63,6 +63,21 @@ malformed. It only rewrites text between `<!-- BUILD:NAME:START -->` and
 Set `"external": true` on anything hosted elsewhere. That is what stamps
 `target="_blank"` onto the link at build time.
 
+### Marking where something was published
+
+A peer-reviewed paper and a LinkedIn post render as the same row: a date, a
+title, topic badges. For a library whose job is credibility that loses the
+distinction, so an entry can carry an optional `venue`:
+
+    "venue": "Peer-reviewed &middot; Computer, IEEE Computer Society, vol. 59 no. 12"
+
+It shows as a small muted line under the title, and it is searchable, so the
+search box finds "IEEE" even though the word is not in the title.
+
+**Leave it out for anything not formally published.** The line works because
+most rows do not have one. Putting "LinkedIn" on twenty-eight entries would
+cost the contrast that makes it worth having.
+
 ### Filing one publication under two topics
 
 `topic` is normally a single string, one of `ospo`, `compliance`, `ai`,

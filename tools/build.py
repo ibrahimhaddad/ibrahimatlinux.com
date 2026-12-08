@@ -41,6 +41,11 @@ ADDING A NEW PUBLICATION
       cover    "/assets/img/covers/name.png", or null for articles
       note     ISBN and role for books, otherwise null
       external true if the url points somewhere other than this site
+      venue    optional. Where it was formally published, e.g.
+               "Peer-reviewed &middot; Computer, IEEE Computer Society". It shows
+               as a small line under the title. Leave it out for anything that
+               was not formally published: a venue only marks an entry out
+               because most entries do not carry one.
 
     Save the file, run the command above, then commit both the JSON and the
     HTML files it changed.
@@ -96,6 +101,8 @@ def validate(items):
             problems.append(f'{where}: year must be a number, not text')
         if not isinstance(i.get('month'), int) or not 1 <= i['month'] <= 12:
             problems.append(f'{where}: month must be a number from 1 to 12')
+        if 'venue' in i and i['venue'] is not None and not isinstance(i['venue'], str):
+            problems.append(f'{where}: venue must be text, or left out')
         if i.get('type') in ('ebook', 'book') and not i.get('cover'):
             problems.append(f'{where}: books and e-books need a cover image')
     return problems
@@ -125,10 +132,14 @@ def card(i):
 
 def row(i):
     badges = ' '.join(f'<span class="badge">{TOPIC_LABEL[t]}</span>' for t in topics(i))
+    # Only the formally published entries carry a venue. Everything else stays
+    # bare, so a venue line is what marks a piece out rather than decoration
+    # every row shares.
+    venue = f'\n            <span class="row__venue">{esc(i["venue"])}</span>' if i.get('venue') else ''
     return f'''        <div class="row" data-type="{i['type']}" data-topic="{' '.join(topics(i))}" data-year="{i['year']}">
           <div class="row__date">{i['date']}</div>
           <div class="row__title">
-            <a href="{html.escape(i['url'], quote=True)}"{ext_attrs(i)}>{esc(i['title'])}</a>
+            <a href="{html.escape(i['url'], quote=True)}"{ext_attrs(i)}>{esc(i['title'])}</a>{venue}
           </div>
           <div class="row__tag">{badges}</div>
         </div>'''
