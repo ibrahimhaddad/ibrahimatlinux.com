@@ -486,7 +486,8 @@
       "legacy": "/wp-content/uploads/2024/07/MOF-06032024.pdf",
       "cover": null,
       "note": null,
-      "external": false
+      "external": false,
+      "venue": "arXiv:2403.13784"
     },
     {
       "type": "ebook",
@@ -512,7 +513,8 @@
       "legacy": "/wp-content/uploads/2024/07/CLAIMED-July2023.pdf",
       "cover": null,
       "note": null,
-      "external": false
+      "external": false,
+      "venue": "IEEE Open Source Science Award, IEEE SERVICES 2023 &middot; arXiv:2307.06824"
     },
     {
       "type": "ebook",
@@ -707,7 +709,8 @@
       "legacy": "/wp-content/uploads/2021/12/an_open_guide_to_evaluating_software_composition_analysis_tools_v21.pdf",
       "cover": null,
       "note": null,
-      "external": false
+      "external": false,
+      "venue": "The Linux Foundation"
     },
     {
       "type": "ebook",
@@ -850,7 +853,8 @@
       "legacy": "/wp-content/uploads/2022/01/improve-oss-dev-final.pdf",
       "cover": null,
       "note": null,
-      "external": false
+      "external": false,
+      "venue": "The Linux Foundation"
     },
     {
       "type": "article",
@@ -902,7 +906,8 @@
       "legacy": "/wp-content/uploads/2021/12/practical_legal_advice.pdf",
       "cover": null,
       "note": null,
-      "external": false
+      "external": false,
+      "venue": "The Linux Foundation"
     },
     {
       "type": "article",
@@ -915,7 +920,8 @@
       "legacy": "/wp-content/uploads/2022/01/lf_pub_releasing_source_code.pdf",
       "cover": null,
       "note": null,
-      "external": false
+      "external": false,
+      "venue": "The Linux Foundation"
     },
     {
       "type": "article",
@@ -928,7 +934,8 @@
       "legacy": "/wp-content/uploads/2022/01/Publishing-Source-Code.pdf",
       "cover": null,
       "note": null,
-      "external": false
+      "external": false,
+      "venue": "The Linux Foundation"
     },
     {
       "type": "article",
@@ -941,7 +948,8 @@
       "legacy": "/wp-content/uploads/2022/01/Open-Sourcing-Proprietary-Technology-Made-Simple.pdf",
       "cover": null,
       "note": null,
-      "external": false
+      "external": false,
+      "venue": "The Linux Foundation"
     },
     {
       "type": "article",
@@ -954,7 +962,8 @@
       "legacy": "/wp-content/uploads/2022/01/Upstreaming-Strengthening-Open-Source-Development.pdf",
       "cover": null,
       "note": null,
-      "external": false
+      "external": false,
+      "venue": "The Linux Foundation"
     },
     {
       "type": "article",
@@ -967,7 +976,8 @@
       "legacy": "/wp-content/uploads/2022/01/Establishing-an-Open-Source-Software-Strategy-Key-Considerations-and-Tactical-Recommendations.pdf",
       "cover": null,
       "note": null,
-      "external": false
+      "external": false,
+      "venue": "The Linux Foundation"
     },
     {
       "type": "article",
@@ -980,7 +990,8 @@
       "legacy": "/wp-content/uploads/2021/12/A-Five-Step-Compliance-Process.pdf",
       "cover": null,
       "note": null,
-      "external": false
+      "external": false,
+      "venue": "The Linux Foundation"
     },
     {
       "type": "article",
@@ -993,7 +1004,8 @@
       "legacy": "/wp-content/uploads/2021/12/Achieving-FOSS-Compliance-in-the-Enterprise.pdf",
       "cover": null,
       "note": null,
-      "external": false
+      "external": false,
+      "venue": "The Linux Foundation"
     },
     {
       "type": "article",
@@ -1006,7 +1018,8 @@
       "legacy": "/wp-content/uploads/2022/01/Glimpse-Into-Recommended-Practices-in-a-FOSS-Compliance-Management-Process.pdf",
       "cover": null,
       "note": null,
-      "external": false
+      "external": false,
+      "venue": "The Linux Foundation"
     },
     {
       "type": "article",
@@ -1019,7 +1032,8 @@
       "legacy": "/wp-content/uploads/2021/12/FOSS-Compliance.pdf",
       "cover": null,
       "note": null,
-      "external": false
+      "external": false,
+      "venue": "The Linux Foundation"
     },
     {
       "type": "article",
@@ -1032,7 +1046,8 @@
       "legacy": "/wp-content/uploads/2021/12/Challenges-and-Solutions.pdf",
       "cover": null,
       "note": null,
-      "external": false
+      "external": false,
+      "venue": "The Linux Foundation"
     },
     {
       "type": "article",
@@ -1045,7 +1060,8 @@
       "legacy": "/wp-content/uploads/2021/12/The-Basic-You-Must-Know.pdf",
       "cover": null,
       "note": null,
-      "external": false
+      "external": false,
+      "venue": "The Linux Foundation"
     },
     {
       "type": "book",
@@ -1084,7 +1100,8 @@
       "legacy": "/wp-content/uploads/2022/01/Good-and-Bad-Reasons.pdf",
       "cover": null,
       "note": null,
-      "external": false
+      "external": false,
+      "venue": "The Linux Foundation"
     },
     {
       "type": "article",
@@ -1097,7 +1114,8 @@
       "legacy": "/wp-content/uploads/2022/01/Unofficial-How-To-of-Open-Sourcing.pdf",
       "cover": null,
       "note": null,
-      "external": false
+      "external": false,
+      "venue": "The Linux Foundation"
     },
     {
       "type": "book",
@@ -1123,7 +1141,8 @@
       "legacy": "/wp-content/uploads/2022/01/Open-Source-Development-Model-Right-for-You.pdf",
       "cover": null,
       "note": null,
-      "external": false
+      "external": false,
+      "venue": "Enterprise Open Source Magazine"
     },
     {
       "type": "article",
@@ -1136,7 +1155,8 @@
       "legacy": "/wp-content/uploads/2022/01/Adopting-an-Open-Source-Approach.pdf",
       "cover": null,
       "note": null,
-      "external": false
+      "external": false,
+      "venue": "Enterprise Open Source Magazine"
     },
     {
       "type": "book",
