@@ -14,7 +14,8 @@ HOW TO RUN IT
     what ships with Python.
 
 WHAT IT TOUCHES
-    library/index.html   the full filterable list of everything
+    library/index.html   the full filterable list of everything, the Year menu
+                         included, so a new year appears there by itself
     index.html           the "Recent reports and e-books" row on the homepage
     sitemap.xml          so search engines see new pages
 
@@ -62,6 +63,17 @@ TOPIC_LABEL = {
     'government': 'Government', 'ma': 'M&amp;A', 'strategy': 'Strategy',
 }
 TYPE_LABEL = {'ebook': 'E-book', 'book': 'Book', 'article': 'Article'}
+
+# The coarse year buckets offered above the individual years. (value, label,
+# from, to); either bound may be None for an open end. The newest period has no
+# upper bound so it keeps working as years pass. Values are what land in ?year=,
+# so changing one breaks links already shared.
+PERIODS = [
+    ('2023-now',    '2023 to now', 2023, None),
+    ('2019-2022',   '2019 to 2022', 2019, 2022),
+    ('2013-2018',   '2013 to 2018', 2013, 2018),
+    ('before-2013', 'Before 2013',  None, 2012),
+]
 VALID_TOPICS = set(TOPIC_LABEL)
 VALID_TYPES = set(TYPE_LABEL)
 
@@ -159,6 +171,47 @@ def featured(i):
         </a>'''
 
 
+def year_select(items):
+    """The Year control: one menu holding the periods and then every year that
+    actually has something in it.
+
+    A chip per year was the obvious thing and it was wrong: twenty chips is a
+    wall, four of those years hold nothing, and four more hold a single item, so
+    a third of the row led somewhere disappointing. A menu is one control, it
+    omits the empty years, and the counts tell you what you are about to get.
+
+    The year list doubles as evidence. Reading 2026 down to 2003 says more about
+    a body of work than four buckets do.
+    """
+    counts = {}
+    for i in items:
+        counts[i['year']] = counts.get(i['year'], 0) + 1
+
+    def span(lo, hi):
+        return sum(n for y, n in counts.items()
+                   if (lo is None or y >= lo) and (hi is None or y <= hi))
+
+    out = ['        <option value="all">All years</option>',
+           '        <optgroup label="Period">']
+    for value, label, lo, hi in PERIODS:
+        n = span(lo, hi)
+        if not n:
+            continue
+        attrs = ''
+        if lo is not None:
+            attrs += f' data-from="{lo}"'
+        if hi is not None:
+            attrs += f' data-to="{hi}"'
+        out.append(f'          <option value="{value}"{attrs}>{label} ({n})</option>')
+    out.append('        </optgroup>')
+    out.append('        <optgroup label="Year">')
+    for y in sorted(counts, reverse=True):
+        out.append(f'          <option value="{y}" data-from="{y}" data-to="{y}">'
+                   f'{y} ({counts[y]})</option>')
+    out.append('        </optgroup>')
+    return '\n'.join(out)
+
+
 def replace_block(path, name, new_html):
     """Swap the text between <!-- BUILD:NAME:START --> and :END --> markers."""
     full = os.path.join(ROOT, path)
@@ -228,6 +281,8 @@ def main():
                   '\n'.join(card(i) for i in covers))
     replace_block('library/index.html', 'ARTICLES',
                   '\n'.join(row(i) for i in articles))
+    replace_block('library/index.html', 'YEARS', year_select(items))
+
     replace_block('library/index.html', 'COUNT',
                   f'        <span id="count">{len(items)}</span> items')
 

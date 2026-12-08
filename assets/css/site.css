@@ -406,6 +406,28 @@ hr{ border:0; border-top:1px solid var(--line); margin:2.5rem 0 }
   margin-left:auto; border:1px solid var(--line-strong); border-radius:var(--radius-sm);
   padding:.45rem .8rem; font-family:inherit; font-size:var(--fs-small); min-width:230px; color:var(--ink);
 }
+
+/* The Year menu. Built to read as a sibling of the search box rather than a
+   browser default dropped into a row of chips: same border, radius, padding
+   and type size. appearance:none removes the platform arrow so the caret below
+   can sit where the padding expects it. */
+.select{
+  appearance:none; -webkit-appearance:none;
+  border:1px solid var(--line-strong); border-radius:var(--radius-sm);
+  padding:.45rem 2.1rem .45rem .8rem;
+  font-family:inherit; font-size:var(--fs-small); font-weight:500;
+  color:var(--ink); background-color:#fff; cursor:pointer;
+  min-width:200px; line-height:1.4;
+  background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath fill='none' stroke='%2364748B' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' d='M1 1.5 6 6.5 11 1.5'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;
+  background-position:right .75rem center;
+  background-size:.7rem;
+  transition:border-color .15s ease, color .15s ease;
+}
+.select:hover{ border-color:var(--accent); color:var(--accent) }
+.select:focus-visible{ border-color:var(--accent) }
+/* A year the current Format or Topic has nothing in. */
+.select option:disabled{ color:var(--line-strong) }
 .result-count{ font-size:var(--fs-small); color:var(--muted); margin-bottom:1.25rem }
 .is-hidden{ display:none !important }
 
@@ -522,6 +544,7 @@ hr{ border:0; border-top:1px solid var(--line); margin:2.5rem 0 }
   .row{ flex-direction:column; gap:.3rem }
   .row__date{ flex:none }
   .search{ margin-left:0; width:100% }
+  .select{ width:100%; min-width:0 }
   .filters{ position:static }
   .footer__grid{ grid-template-columns:1fr }
 }

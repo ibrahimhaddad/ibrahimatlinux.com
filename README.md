@@ -99,47 +99,35 @@ spaces, and `library.js` matches against that list rather than comparing the
 whole attribute. `build.py` rejects an unknown topic, an empty list, and the
 same topic listed twice.
 
-## Changing the library's year periods
+## The library's Year menu
 
-The Year row filters by period rather than by individual year. Twenty years are
-represented and four of them, 2004, 2009, 2014 and 2015, hold nothing, so a chip
-per year would be a wall of buttons with dead ends in it.
+Format and Topic are chips. Year is a menu, and `build.py` generates it from
+the data, so a year appears there as soon as something is published in it and
+you never touch the markup.
 
-The periods are plain HTML in `library/index.html`, inside the third
-`filters__row`. `build.py` does not generate or touch that row, so edit it by
-hand:
+A chip per year was the first attempt and it was wrong. Twenty years, four of
+them (2004, 2009, 2014, 2015) holding nothing, and four more holding a single
+item: a third of the row led somewhere disappointing. The menu omits the empty
+years and puts a count against every entry, so nobody clicks 2016 expecting
+more than the one thing in it.
 
-    <button class="chip" data-filter="year" data-value="2019-2022"
-            data-from="2019" data-to="2022" aria-pressed="false">2019&ndash;2022</button>
+The coarse buckets above the years come from `PERIODS` near the top of
+`tools/build.py`:
 
-`data-from` and `data-to` are inclusive bounds and either can be left off for an
-open end. The newest chip carries only `data-from`, so it keeps working as years
-pass; the oldest carries only `data-to`. `data-value` is what lands in the URL,
-so keep it short and stable once a link is out in the world.
+    PERIODS = [
+        ('2023-now',    '2023 to now', 2023, None),
+        ...
+    ]
 
-The periods currently hold 38, 19, 9 and 21 items. Rebalance them when the newest
-one grows top-heavy, which it will: roughly half the library is from the last
-four years.
+Value, label, from, to. Either bound can be `None` for an open end, which is
+why the newest period keeps working as years pass. **The value lands in
+`?year=`, so changing one breaks links already shared.** A period with nothing
+in it is left out of the menu.
 
-## The ORCID iD
-
-The iD appears in three places: the footer "Elsewhere" list, the intro on
-`/library/`, and the `sameAs` array in the schema.org block. All three live on
-every page except the library display, which is on `/library/` alone.
-
-`sameAs` is the one that earns its keep. It is invisible to readers and is how
-search engines tie this site, ORCID and Google Scholar together as one person.
-Add any future profile there as well as to the footer.
-
-**The icon is ORCID's official SVG, self-hosted** at `assets/img/orcid.svg`.
-Their display guidelines ask for the green mark beside the full
-`https://orcid.org/…` URI rather than the bare digits, which is why the library
-line reads the way it does.
-
-Do not replace it with the snippet ORCID hands out. That one hotlinks the icon
-from their servers, which puts a third-party request on every page view and
-breaks silently if they move the file, and it also opens a named window instead
-of a new tab and carries a CSS class this site does not define.
+The counts are recomputed in the browser whenever Format, Topic or the search
+box changes, and a year with nothing left in it is disabled. Static counts
+would be a lie the moment a second filter was on: "2025 (22)" next to Books,
+when only one of those is a book.
 
 ## Adding a logo to a logo row
 
