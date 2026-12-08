@@ -509,12 +509,12 @@
       "year": 2023,
       "month": 7,
       "topic": "strategy",
-      "url": "/files/2024/07/CLAIMED-July2023.pdf",
+      "url": "https://arxiv.org/abs/2307.06824",
       "legacy": "/wp-content/uploads/2024/07/CLAIMED-July2023.pdf",
       "cover": null,
       "note": null,
-      "external": false,
-      "venue": "IEEE Open Source Science Award, IEEE SERVICES 2023 &middot; arXiv:2307.06824"
+      "external": true,
+      "venue": "IEEE Open Source Science Award, IEEE SERVICES 2023"
     },
     {
       "type": "ebook",
