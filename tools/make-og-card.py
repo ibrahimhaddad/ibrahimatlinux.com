@@ -42,7 +42,7 @@ MUTED = '#8FA6C4'       # the footer's muted blue
 RULE = '#26456F'
 
 CLAIM = 'I have run both sides of open source.'
-NAME = 'IBRAHIM HADDAD, PhD'
+NAME = 'IBRAHIM F. HADDAD, PhD'
 DOMAIN = 'ibrahimatlinux.com'
 
 FONTS = {

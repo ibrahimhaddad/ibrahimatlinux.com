@@ -117,7 +117,7 @@ def write_svg(path_markup):
     r = round(SIZE * CORNER)
     svg = (
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {SIZE} {SIZE}" '
-        f'role="img" aria-label="Ibrahim Haddad">'
+        f'role="img" aria-label="Ibrahim F. Haddad">'
         f'<rect width="{SIZE}" height="{SIZE}" rx="{r}" ry="{r}" fill="{ACCENT}"/>'
         f'{path_markup}'
         f'</svg>\n'
