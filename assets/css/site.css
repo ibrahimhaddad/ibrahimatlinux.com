@@ -527,14 +527,6 @@ hr{ border:0; border-top:1px solid var(--line); margin:2.5rem 0 }
 }
 
 @media (max-width:680px){
-  .nav{
-    display:none; position:absolute; top:68px; left:0; right:0;
-    background:#fff; border-bottom:1px solid var(--line);
-    flex-direction:column; align-items:stretch; padding:.75rem; gap:.15rem;
-  }
-  .nav.is-open{ display:flex }
-  .nav .btn{ margin:.5rem 0 0; justify-content:center }
-  .nav-toggle{ display:block }
   .grid--2,.grid--3,.grid--4{ grid-template-columns:1fr }
   .stats{ grid-template-columns:1fr 1fr; gap:1.75rem }
   .stat b{ font-size:2.2rem }
@@ -773,4 +765,30 @@ hr{ border:0; border-top:1px solid var(--line); margin:2.5rem 0 }
 .orcid__icon{
   display:inline-block; width:1em; height:1em;
   vertical-align:-.12em; margin-inline-end:.4em;
+}
+
+/* ==========================================================================
+   NAVIGATION BREAKPOINT
+   The menu collapsed to the hamburger at 680px, which was too late: the
+   wordmark, six links and the Get in touch button already overflowed the
+   header from about 740px down, pushing the whole page sideways on small
+   tablets and on phones held in landscape.
+
+   So the collapse is its own breakpoint now, at 860px, rather than riding
+   along with the 680px block above. The bar is only ever shown at widths
+   where it genuinely fits, and the rest of the 680px rules are untouched.
+
+   Lives down here with the other additions because section 6 RESPONSIVE sits
+   above this block: a max-width rule written up there would be overridden by
+   whatever this block declares later in the file.
+   ========================================================================== */
+@media (max-width:860px){
+  .nav{
+    display:none; position:absolute; top:68px; left:0; right:0;
+    background:#fff; border-bottom:1px solid var(--line);
+    flex-direction:column; align-items:stretch; padding:.75rem; gap:.15rem;
+  }
+  .nav.is-open{ display:flex }
+  .nav .btn{ margin:.5rem 0 0; justify-content:center }
+  .nav-toggle{ display:block }
 }
